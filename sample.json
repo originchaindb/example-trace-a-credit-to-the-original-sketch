@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Sketch",
+    "based_on": null,
+    "artist": "Isha"
+  },
+  {
+    "id": "Colour",
+    "based_on": "Sketch",
+    "artist": "Teo"
+  },
+  {
+    "id": "Final",
+    "based_on": "Colour",
+    "artist": "Bo"
+  }
+]
