@@ -1,6 +1,6 @@
 # Trace a credit to the original sketch
 
-**Animation production** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3202) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#trace-a-credit-to-the-original-sketch)
+**Animation production** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3202)
 
 **Who drew the original sketch?** A finished frame can hide the people who worked on earlier versions. A credit trail lets a studio recognise each contribution.
 
